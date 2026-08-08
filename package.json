@@ -3,15 +3,15 @@
   "version": "0.0.0",
   "description": "A SolidJS port of the Tailwind Catalyst UI kit.",
   "license": "MIT",
-  "author": "eriksmith",
+  "author": "pistolricks",
   "contributors": [],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/eriksmith/solid-catalyst.git"
+    "url": "git+https://github.com/pistolricks/solid-catalyst.git"
   },
-  "homepage": "https://github.com/eriksmith/solid-catalyst#readme",
+  "homepage": "https://github.com/pistolricks/solid-catalyst#readme",
   "bugs": {
-    "url": "https://github.com/eriksmith/solid-catalyst/issues"
+    "url": "https://github.com/pistolricks/solid-catalyst/issues"
   },
   "files": [
     "dist"
